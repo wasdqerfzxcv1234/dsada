@@ -1,0 +1,72 @@
+* {
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+main {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    position: relative;
+    width: 15%;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    border: #eee 1px solid;
+    border-radius: 10px;
+    box-shadow: #eee 0 0 10px;
+}
+
+.container > *{
+    padding: 15px 0 15px 0;
+}
+
+form > * {
+    margin: 15px 0 15px 0;
+}
+
+.user-name, .password {
+    display: flex;
+    flex-direction: column;
+}
+
+.user-name > label, .password > label {
+    margin: 5px 0 5px 0;
+}
+
+.user-name > input, .password > input {
+    padding: 5px 0 5px 10px;
+    border: #eee 1px solid;
+    box-shadow: #eee 0 0 5px;
+    border-radius: 6px;
+    outline: none;
+}
+
+.btn {
+    padding-top: 10px;
+    display: flex;
+    justify-self: center;
+    align-items: center;
+    height: 100%;
+}
+
+.btn > button {
+    cursor: pointer;
+    padding: 7px 16px 7px 16px;
+    outline: none;
+    transition: all 0.3s ease-in-out;
+    border-radius: 8px;
+    border: #eee 1px solid;
+}
+
+.btn > button:hover {
+    transform: translateY(-2px);
+}

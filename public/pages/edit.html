@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../asset/style/main.css">
+    <link rel="stylesheet" href="../asset/style/edit.css">
+</head>
+<body>
+    <nav>
+        <div class="content">
+            <div class="left">
+                <div class="logo">
+                    <h2><span>Dobot</span>challenge</h2>
+                </div>
+                <div class="menu">
+                    <div class="teamlist">
+                        <a  href="team-list.html">รายชื่อทีม</a>
+                    </div>
+                    <div class="point">
+                        <a href="point.html">ให้คะแนน</a>
+                    </div>
+                    <div class="edit">
+                        <a class="now" href="edit.html">แก้ไขทีม</a>
+                    </div>
+                </div>
+            </div>
+            <div class="right">
+                <div class="logout">
+                    <button>ออกจากระบบ</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <main>
+        <h2>
+            เพิ่มทีม
+        </h2>
+        <div class="form-edit">
+            <form >
+                <div class="team-name">
+                    <label for="team-name">ชื่อทีม</label>
+                    <input name="team-name" required>
+                </div>
+                <div class="school-name">
+                    <label for="school-name">ชื่อโรงเรียน</label>
+                    <input name="school-name" required>
+                </div>
+                <div class="btn">
+                    <button >เพิ่มทีม</button>
+                </div>
+            </form>
+        </div>
+        <h2>
+            ลบทีม
+        </h2>
+        <div class="table">
+                <table>
+                    <thead>
+                        <tr>
+                            <td>รายชื่อ</td>
+                            <td>โรงเรียน</td>
+                            <td>ดำเนินการ</td>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>ข้าวมันไก่ต้ม</td>
+                            <td>ชลชาย</td>
+                            <td><button>นับคะแนน</button></td>
+                        </tr>
+                        <tr>
+                            <td>ข้าวมันไก่ทอด</td>
+                            <td>ชลชาย</td>
+                            <td><button>นับคะแนน</button></td>
+                        </tr>
+                        <tr>
+                            <td>ถั่วแดง</td>
+                            <td>dsaj</td>
+                            <td><button>นับคะแนน</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
